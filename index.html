@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📚 Book Archive</h1>
+
+    <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search by title or author..." oninput="filterBooks()">
+        
+        <h3>Include Tag:</h3>
+        <select id="includeTag">
+            <option value="">--Select Tag--</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Romance">Romance</option>
+            <option value="Adventure">Adventure</option>
+        </select>
+
+        <h3>Exclude Tag:</h3>
+        <select id="excludeTag">
+            <option value="">--Select Tag--</option>
+            <option value="Sad">Sad</option>
+            <option value="Violence">Violence</option>
+        </select>
+
+        <button onclick="filterBooks()">Apply Filters</button>
+
+    </div>
+
+    <div id="bookContainer" class="book-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
